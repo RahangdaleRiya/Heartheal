@@ -9,7 +9,7 @@ import { Header } from "@/components/Header";
 import { AlertCircle, X } from "lucide-react";
 
 export default function Home() {
-  const [provider, setProvider] = useState<"gemini" | "groq">("gemini");
+  const [provider, setProvider] = useState<"gemini" | "groq">("groq");
   const [, setMood] = useState<string | null>(null);
   const { messages, isLoading, error, sendMessage, stopGeneration, clearMessages } =
     useChat({ provider });
